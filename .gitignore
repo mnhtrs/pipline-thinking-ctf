@@ -1,0 +1,36 @@
+# Python / Node / Virtual Environments
+.venv/
+venv/
+*_env/
+__pycache__/
+*.pyc
+node_modules/
+
+# Temporary CTF Analysis & Untrusted Artifacts
+work/
+challenges/
+scratch/
+extracted/
+tmp/
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+*.pcap
+*.pcapng
+*.evtx
+*.dd
+*.img
+*.raw
+*.vmem
+*.dmp
+*.apk
+
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
